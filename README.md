@@ -36,8 +36,8 @@ Each row is a cohort (month of first purchase), each column is months since that
 
 1. **Retention is very low.** Of about 93,358 customers with a delivered order, only 421 (about 0.45%) ordered again in the month right after their first purchase. Month 2 had 273 and month 3 had 192 active customers.
 2. **Most returns happen in month 1.** Month 1 is the strongest column in the heatmap (roughly 0.2% to 0.7% by cohort), then retention falls and stays near zero.
-3. **Overall repeat rate is about 3%.** Across all large states, only around 3% of customers ordered more than once.
-4. **Location barely matters.** Among states with 500+ customers, repeat rate stays within a narrow band around 3% (for example SP 3.14%, RJ 3.31%). MT is highest at 3.50% but has only 856 customers, so the difference is not reliable.
+3. **Repeat purchases are rare everywhere.** Across the 17 states with 500+ customers, only 1.67% to 3.50% of customers ordered more than once, and the biggest states (SP, RJ, MG) sit near 3%.
+4. **Location has only a small effect.** The large states cluster around 3% (SP 3.14%, RJ 3.31%, MG 2.97%). MT is highest (3.50%, 856 customers) and CE is lowest (1.67%, 1,258 customers), but both rest on small repeat counts (30 and 21 customers), so these gaps should be treated with caution.
 5. **Payment type shows small differences.** Credit card and boleto both sit at 2.99%. Voucher is 3.60% and debit card 2.29%, but both groups are small (2,835 and 1,440 customers), so these gaps are not conclusive.
 6. **The problem is platform-wide.** No state or payment group retains customers well, which suggests the cause is not one specific segment.
 
